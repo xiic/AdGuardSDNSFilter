@@ -3,7 +3,7 @@
 ! Description: Filter composed of several other filters (AdGuard Base filter, Social media filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-! Last modified: 2026-11-30T05:38:52.489Z
+! Last modified: 2026-11-30T18:00:22.132Z
 !
 ! Compiled by @adguard/hostlist-compiler v2.1.0
 !
@@ -19,6 +19,7 @@
 ! Bad: /banner.jpg (should be in general_url.txt)
 ! Bad: ||legitwebsite.com^$third-party (should be in adservers.txt)
 !
+||dmads.dailymotion.com^
 ||fido.xhamster.com^
 ||x.appbrain.com^
 ||cdn.dezacibesodexi.com^
@@ -1246,6 +1247,7 @@ vkcdnservice.appspot.com^
 ||6buueioe.xyz^
 ||6by30.com^
 ||6c1afc5b6b.com^
+||6c3128gnpnxj92.cfd^
 ||6c7000c257.com^
 ||6d30803f5f.com^
 ||6d8daaf48f.com^
@@ -1295,6 +1297,7 @@ vkcdnservice.appspot.com^
 ||7142f2be39.com^
 ||71b2d37f74.com^
 ||71df446534.com^
+||71exz52wqntpxbixh2t85k.rest^
 ||7246ae5b07.com^
 ||724969cf37.com^
 ||72935d1104.com^
@@ -1543,6 +1546,7 @@ vkcdnservice.appspot.com^
 ||9e1b47e1b9.com^
 ||9e6b5751c2.com^
 ||9e9cb445eb.com^
+||9ey943k86ocip5t7g7kn6872x4.rest^
 ||9f38fe9b98.com^
 ||9f88a926f4.com^
 ||9fcd0e3ecc.com^
@@ -1555,6 +1559,7 @@ vkcdnservice.appspot.com^
 ||9l3s3fnhl.com^
 ||9l5ss9l.de^
 ||9lwl6rsk.xyz^
+||9pltwnhrrcp5ixu.rest^
 ||9pub.io^
 ||9s4l9nik.de^
 ||9t5.me^
@@ -2446,6 +2451,7 @@ vkcdnservice.appspot.com^
 ||aegipanginsengbrevets.cyou^
 ||aegmdwmvhesof.website^
 ||aehjiuheifpop.online^
+||aehpozpkiucju.online^
 ||aeiptbtyknklq.online^
 ||aekrfkxnlisls.site^
 ||aelrjtmxchqlk.site^
@@ -2621,6 +2627,7 @@ vkcdnservice.appspot.com^
 ||agdojnohlriv.in^
 ||agdqpqizyvmyx.online^
 ||aged-throat.pro^
+||agedablate.cyou^
 ||agedycsmjwbtt.website^
 ||agegodfatherbritish.com^
 ||ageingja.com^
@@ -2801,6 +2808,7 @@ vkcdnservice.appspot.com^
 ||airshedcoart.com^
 ||airshipgraphs.qpon^
 ||airtsroyalty.cyou^
+||airyfalcon.info^
 ||airyorchid.com^
 ||airzwdxnrgkte.online^
 ||aiscsaxgwwdtj.online^
@@ -3241,6 +3249,7 @@ vkcdnservice.appspot.com^
 ||anambinders.com^
 ||anamuel-careslie.com^
 ||anankesfigurer.com^
+||anantercarpi.cyou^
 ||anapirate.com^
 ||anarchytyroma.click^
 ||anastasia-international.com^
@@ -3421,6 +3430,7 @@ vkcdnservice.appspot.com^
 ||aopikqzneorvp.site^
 ||aopwtbxzenjva.online^
 ||aoqnrhqvtrfqz.com^
+||aorntiexnilig.space^
 ||aorzbyyrhlavn.site^
 ||aoteasweats.com^
 ||aotewsxzxbnzj.space^
@@ -3464,6 +3474,7 @@ vkcdnservice.appspot.com^
 ||apilinagglespuddy.cfd^
 ||apiolinarriere.com^
 ||apirasutexruk.website^
+||apitongturcic.cfd^
 ||apizqaczw.com^
 ||apkomwofwbbjt.space^
 ||apkyeimuizlax.space^
@@ -3563,6 +3574,7 @@ vkcdnservice.appspot.com^
 ||aqoypamhofdah.site^
 ||aqpkokeeyyncfl.com^
 ||aqqxtdtrhzmiq.site^
+||aqrgcuvyfzfrw.website^
 ||aqrxpkilbxndv.site^
 ||aqslujcrohco.in^
 ||aqsoxbwa.in^
@@ -3619,6 +3631,7 @@ vkcdnservice.appspot.com^
 ||arffksfrxxwpm.online^
 ||argalalirate.cyou^
 ||argeersattical.click^
+||argeerskubanka.com^
 ||argilsmarsh.com^
 ||arglebebrush.qpon^
 ||arglesalicemitt.cyou^
@@ -3677,6 +3690,7 @@ vkcdnservice.appspot.com^
 ||aroyntpsha.qpon^
 ||arpencmdr.com^
 ||arpoyoiriphet.space^
+||arpqntjckndja.online^
 ||arqftuaksk.in^
 ||arrangedateslocally.com^
 ||arrhdkf.qpon^
@@ -3848,6 +3862,7 @@ vkcdnservice.appspot.com^
 ||astelicbanes.com^
 ||asterbiscusys.com^
 ||asterdrizzle.org^
+||astermountain.com^
 ||astfhcceyvyag.site^
 ||asthmanotchcave.com^
 ||astjigglypuffchan.com^
@@ -4013,6 +4028,7 @@ vkcdnservice.appspot.com^
 ||aujdoisblpboq.online^
 ||aukamoebae.cyou^
 ||aukgiecbioahe.website^
+||aukgriffon.click^
 ||aukjylvsljien.site^
 ||auktrnxlletwx.online^
 ||aunnnuvegyzfm.website^
@@ -4030,6 +4046,7 @@ vkcdnservice.appspot.com^
 ||aureliatmeses.com^
 ||aureolahookies.com^
 ||aurescadrachen.com^
+||aurirbensel.cfd^
 ||auristscinter.qpon^
 ||auritewrager.cyou^
 ||aurjtqfdvqdgh.site^
@@ -4157,6 +4174,7 @@ vkcdnservice.appspot.com^
 ||awecre.com^
 ||awecrptjmp.com^
 ||aweekyeasty.com^
+||aweimbmbntaaj.website^
 ||awejmp.com^
 ||awembd.com^
 ||awemdia.com^
@@ -4194,6 +4212,7 @@ vkcdnservice.appspot.com^
 ||awnexus.com^
 ||awnypearch.com^
 ||awoddugfwgwvu.site^
+||awoupqxiouvzr.space^
 ||awozdcvzjgbnh.online^
 ||awpcrpu.com^
 ||awpmzlkylwrnb.space^
@@ -4415,6 +4434,7 @@ vkcdnservice.appspot.com^
 ||baccarat212.com^
 ||bacchaenaggar.com^
 ||bacchiccupule.qpon^
+||bachedskidlid.cfd^
 ||backachedimpleparalyses.com^
 ||backachegrudgesiamese.com^
 ||backsetretallylethes.qpon^
@@ -4734,6 +4754,7 @@ vkcdnservice.appspot.com^
 ||bdlswelled.qpon^
 ||bdnbziqcmbhnv.space^
 ||bdnstkfqsxmtv.online^
+||bdogahnepyaqc.website^
 ||bdosvvruhvhiu.site^
 ||bdpgjmobltabc.space^
 ||bdphtzfhmnfxo.space^
@@ -4804,6 +4825,7 @@ vkcdnservice.appspot.com^
 ||bef77.com^
 ||befdxunkkaxxn.site^
 ||befhzmscrrrjr.website^
+||befilchmultipataco.cyou^
 ||befirstcdn.com^
 ||befistelvish.shop^
 ||befophumesklater.cyou^
@@ -5087,6 +5109,7 @@ vkcdnservice.appspot.com^
 ||bhavkiyrxbifv.space^
 ||bhbydrisbxmnu.site^
 ||bhciqwzxqtccc.online^
+||bhfczdyxxggdt.space^
 ||bhfrnzxxcxhbn.store^
 ||bhfrttttyyruo.store^
 ||bhfzloklqsxsg.online^
@@ -5819,6 +5842,7 @@ vkcdnservice.appspot.com^
 ||bpqdwnklzaklg.site^
 ||bprsvoikehhdr.space^
 ||bptibdkuxvrxg.space^
+||bptramper.com^
 ||bpvoctpvauvyv.website^
 ||bqaexglloopzz.site^
 ||bqaijuqtjwpbf.website^
@@ -5836,6 +5860,7 @@ vkcdnservice.appspot.com^
 ||bqmshxayvjnur.site^
 ||bqnycimizqnnd.website^
 ||bqohmtzgtwyvi.space^
+||bqpcskkdvwscs.online^
 ||bqptdcceaoeam.online^
 ||bqqwgpnffgvfbqu.rest^
 ||bqrlsqntbrehe.space^
@@ -6904,6 +6929,7 @@ vkcdnservice.appspot.com^
 ||cdfkygvddsbre.online^
 ||cdfwqyspbpiqf.space^
 ||cdgkujwndixlc.online^
+||cdhqajnklckkp.space^
 ||cdhzzqqmnmpqf.website^
 ||cdiipxzghaoln.online^
 ||cdkbehymuftsh.site^
@@ -7377,6 +7403,7 @@ vkcdnservice.appspot.com^
 ||cieapkjfmavqd.site^
 ||cieefwimgocmj.com^
 ||ciehqtjmixqnz.site^
+||cif4ttubkn3g88u8ej1ql.cfd^
 ||ciflyeoaawica.site^
 ||cigjihhpao.in^
 ||cigygozsqgnmt.online^
@@ -7656,6 +7683,7 @@ vkcdnservice.appspot.com^
 ||clmcbgttfttef.website^
 ||clmmandkbvlto.space^
 ||clnnusgbmqhnr.space^
+||clntxdnnzuifa.space^
 ||clo1p7jd.xyz^
 ||cloabobra.cyou^
 ||clobberprocurertightwad.com^
@@ -8021,6 +8049,7 @@ vkcdnservice.appspot.com^
 ||conduit-banners.com^
 ||conduit-services.com^
 ||conermoocher.com^
+||conescreeps.cyou^
 ||conevastly.com^
 ||conferenceturkeybooking.com^
 ||confessedwarmth.com^
@@ -8183,6 +8212,7 @@ vkcdnservice.appspot.com^
 ||corinnewhiffy.com^
 ||corkdeclarationfourteenth.com^
 ||corkingmauling.cyou^
+||corneaautomencuriate.cyou^
 ||cornedmurrina.com^
 ||corneey.com^
 ||corneredtomb.com^
@@ -8318,8 +8348,10 @@ vkcdnservice.appspot.com^
 ||cpdvdlzrujrsl.online^
 ||cpekswqunwtsk.space^
 ||cpg-cdn.com^
+||cpgdwnibyezfc.online^
 ||cphdrifdksdcr.site^
 ||cpiutdrcihvim.space^
+||cpkalchalmumm.website^
 ||cpkkovvuacrwx.site^
 ||cplayer.pw^
 ||cpm.biz^
@@ -8758,6 +8790,7 @@ vkcdnservice.appspot.com^
 ||curataiolis.com^
 ||curatnestful.com^
 ||curbingspider.com^
+||curdledmartius.click^
 ||curerowland.com^
 ||curiarawolfkin.com^
 ||curiodaedal.shop^
@@ -9260,6 +9293,7 @@ vkcdnservice.appspot.com^
 ||dckyniuepompl.online^
 ||dcleuevkxvzmr.site^
 ||dcmbzbtgqiyvd.website^
+||dcnokhoxriblg.online^
 ||dcoardvma.in^
 ||dcornvtnzpnta.site^
 ||dcpiylakiagvi.site^
@@ -9449,6 +9483,7 @@ vkcdnservice.appspot.com^
 ||degustochroma.click^
 ||deheymjqgdkys.online^
 ||dehiscekmet.cyou^
+||dehorsunseat.cyou^
 ||dehvgmbchvkcm.online^
 ||deicidetwos.com^
 ||deixislathen.click^
@@ -10391,6 +10426,7 @@ vkcdnservice.appspot.com^
 ||dqgxcjyrfawra.online^
 ||dqhepocpcwspj.space^
 ||dqkmqfecjcjcm.site^
+||dqliavnuuczxf.space^
 ||dqlnwrulga.com^
 ||dqlrjkhbgtncp.space^
 ||dqmgvcgaghhww.online^
@@ -11047,6 +11083,7 @@ vkcdnservice.appspot.com^
 ||duxlpoavm.in^
 ||duxobyikbhknx.online^
 ||duzgntgfdihcp.space^
+||dvdmyjryghcil.space^
 ||dvgoehfjbdwyz.space^
 ||dvhintgubzivus.com^
 ||dvjenundsitys.space^
@@ -11233,6 +11270,7 @@ vkcdnservice.appspot.com^
 ||eagerangle.com^
 ||eagerbrass.com^
 ||eagercandy.com^
+||eagercarrot.com^
 ||eagerdish.org^
 ||eagerlycuisinecast.com^
 ||eagermortgage.pro^
@@ -11421,6 +11459,7 @@ vkcdnservice.appspot.com^
 ||edqcwkyitviom.space^
 ||edrbkcbxdkbig.site^
 ||edscmjsoexzkd.site^
+||edsnhtvwknjaj.website^
 ||edsseclfzqwtz.online^
 ||edtheparllase.com^
 ||edtoflyawayutbefo.org^
@@ -11604,6 +11643,7 @@ vkcdnservice.appspot.com^
 ||ehzxvqyrxydqv.space^
 ||eiaojxolvjtfe.website^
 ||eidolicresigns.cfd^
+||eidolicskinful.cyou^
 ||eiesarcxzhfhe.space^
 ||eifitcannotke.org^
 ||eigbxvnpedwcv.site^
@@ -11630,6 +11670,7 @@ vkcdnservice.appspot.com^
 ||eipdhrerwpdnd.space^
 ||eipeermd.xyz^
 ||eirqltkfddttl.website^
+||eisellgawking.rest^
 ||eiteribesshaints.com^
 ||eitmtqclpokfh.site^
 ||eitxkgnygjdsu.website^
@@ -11936,6 +11977,7 @@ vkcdnservice.appspot.com^
 ||encrasp.qpon^
 ||encratykenelm.com^
 ||encrummage.click^
+||encrwgzuzdzni.space^
 ||encyclopaediafoodpatent.com^
 ||encyclopaediaforever.com^
 ||encyclopediaskilled.com^
@@ -12009,6 +12051,7 @@ vkcdnservice.appspot.com^
 ||enoilnickerylibers.cfd^
 ||enolizekiedifform.cyou^
 ||enosblurter.com^
+||enosiststrakes.com^
 ||enot.fyi^
 ||enoughprosperabsorbed.com^
 ||enqbhjqulihto.com^
@@ -12094,6 +12137,7 @@ vkcdnservice.appspot.com^
 ||eokuowbvy.com^
 ||eolithlippia.com^
 ||eolrjhouwnzrz.site^
+||eomeconpinmanunaflow.cyou^
 ||eondunpea.com^
 ||eonrjanlbksmi.website^
 ||eonwuljgmyjep.site^
@@ -12108,6 +12152,7 @@ vkcdnservice.appspot.com^
 ||eosaedvbjx.com^
 ||eosinesfacks.com^
 ||eosopqdrtglpx.online^
+||eotppzoyssqwt.website^
 ||eousnkffnnbes.space^
 ||eovhjagicwtxn.site^
 ||eowmjxlvrsqgx.website^
@@ -12585,6 +12630,7 @@ vkcdnservice.appspot.com^
 ||exepahzmgwfiz.site^
 ||exercecocket.qpon^
 ||exercisepatronize.com^
+||exertgasless.click^
 ||exertsgarten.cfd^
 ||exfaxmqnmnzwg.online^
 ||exgrntvgdmflc.website^
@@ -12714,6 +12760,7 @@ vkcdnservice.appspot.com^
 ||eywfrgacrxglz.online^
 ||eywikbfstrckw.space^
 ||eywiwuhxrfdnb.online^
+||eyxcwfeyerubn.online^
 ||eyxerhcpptb8f2.cfd^
 ||eyyhsmsvymolw.online^
 ||ezacbjalzjvrb.online^
@@ -12786,6 +12833,7 @@ vkcdnservice.appspot.com^
 ||fable-assets.click^
 ||fabulousbreeze.com^
 ||fabulousbridge.com^
+||fabulouscitrus.biz^
 ||fabulousclover.com^
 ||fabwefnidsxul.site^
 ||facebaroviger.cyou^
@@ -13123,6 +13171,7 @@ vkcdnservice.appspot.com^
 ||fermeryinarkrecooks.cfd^
 ||fermionretruearcella.cyou^
 ||fermolo.info^
+||fernthunder.com^
 ||ferntravelleddeduct.com^
 ||fernzenith.com^
 ||ferocitycandour.com^
@@ -13443,6 +13492,7 @@ vkcdnservice.appspot.com^
 ||fjsmzymmzjyck.online^
 ||fjtpqjyqhmepm.online^
 ||fjtvobmsspten.online^
+||fjutsimxxmeih.space^
 ||fjwdygativowy.space^
 ||fjwhpouzlllfh.space^
 ||fjypjaujkuwkd.space^
@@ -13506,6 +13556,7 @@ vkcdnservice.appspot.com^
 ||flaxyennuis.rest^
 ||flbgjqtmvlbvq.site^
 ||flbxucmaubexw.space^
+||flchhaiqqtitp.website^
 ||fldlnileuinni.online^
 ||fldxtwanion.com^
 ||fleamx.com^
@@ -13826,6 +13877,7 @@ vkcdnservice.appspot.com^
 ||fortuneswhichacceleration.com^
 ||fortuneswungenpikas.cfd^
 ||foruftuiov.com^
+||forumstalis.cyou^
 ||forvayburlaps.com^
 ||forworksyconus.com^
 ||forzhemen.com^
@@ -14666,6 +14718,7 @@ vkcdnservice.appspot.com^
 ||geckad.com^
 ||geckomaple.com^
 ||geckxmcccnhbc.space^
+||gedsupaisle.com^
 ||geenvqqqccffg.online^
 ||geerahyasmak.cfd^
 ||geestsfigaro.com^
@@ -14843,6 +14896,7 @@ vkcdnservice.appspot.com^
 ||ggsfq.com^
 ||gguphuaatdwtd.online^
 ||ggvbrxgpcuijg.online^
+||ggvcdwhgsmhvn.online^
 ||ggvfcdgssrppa.store^
 ||ggwlsmnaidwbj.space^
 ||ggwzihuwsvnpn.site^
@@ -15438,6 +15492,7 @@ vkcdnservice.appspot.com^
 ||gqdnvupzqvnmz.site^
 ||gqfck5gnwf88zjqq6pepmwvfg48.cfd^
 ||gqfpqtbdok.com^
+||gqfqpbxgoihrk.online^
 ||gqgyurwgwlcux.space^
 ||gqhkkcqfnxuiu.site^
 ||gqhufphizxbjc.site^
@@ -15502,6 +15557,7 @@ vkcdnservice.appspot.com^
 ||gratefulcrane.pro^
 ||gratefuldawn.com^
 ||gratefulfinch.com^
+||gratefulhill.biz^
 ||gratefulmeadow.info^
 ||grateimperial.com^
 ||gratinschildre.cyou^
@@ -15746,6 +15802,7 @@ vkcdnservice.appspot.com^
 ||guiserdewax.com^
 ||guisianoutyardwee.cfd^
 ||guitarinterim.com^
+||gujratiniduli.rest^
 ||gukahdbam.com^
 ||gukogwaqmfik.in^
 ||gukqvkdcaldnp.website^
@@ -15869,6 +15926,7 @@ vkcdnservice.appspot.com^
 ||gxamstuuiqa.com^
 ||gxcmcnzgoxjcu.online^
 ||gxco96vpjfm5thllbo.cfd^
+||gxdsnfidsgquz.website^
 ||gxeftljatpnzm.space^
 ||gxfftsdvmekwu.site^
 ||gxfrctjcgfstn.website^
@@ -15940,6 +15998,7 @@ vkcdnservice.appspot.com^
 ||gzbivgztyxmdj.site^
 ||gzdsnsgboqrbs.online^
 ||gzekicodtacr.in^
+||gzeqrartojab.in^
 ||gzixulghosre.in^
 ||gzkignkqikrix.online^
 ||gzkufomgzjzug.online^
@@ -16023,6 +16082,7 @@ vkcdnservice.appspot.com^
 ||hakamrabious.rest^
 ||hakbgofalvjbs.space^
 ||hakeemjobarbe.cyou^
+||hakluqornnp.in^
 ||hakvzygpdpnbx.online^
 ||halalasardeb.com^
 ||halberdosiery.com^
@@ -16068,6 +16128,7 @@ vkcdnservice.appspot.com^
 ||handnlacdtehg.website^
 ||handsabdal.com^
 ||handskeeping.com^
+||handsome-living.pro^
 ||handsome-storm.com^
 ||handtub.com^
 ||handwritingglass.com^
@@ -16245,6 +16306,7 @@ vkcdnservice.appspot.com^
 ||hbyopxzrrtetp.store^
 ||hbztmxgtnacin.site^
 ||hcatwjkchbjpv.website^
+||hcavuodinstng.space^
 ||hcbgtikhsisme.online^
 ||hcctlaikbgfvr.website^
 ||hcefethgwvivy.space^
@@ -16252,6 +16314,7 @@ vkcdnservice.appspot.com^
 ||hceofhekgmpu.com^
 ||hcgzmbfewulwh.website^
 ||hchdrvxzdimoj.online^
+||hchgqxsdumrgg.website^
 ||hchwkwwflqsrc.website^
 ||hcibbiitctw.com^
 ||hcjjizmrsilri.online^
@@ -16890,6 +16953,7 @@ vkcdnservice.appspot.com^
 ||holsteracool.com^
 ||holuagency.top^
 ||homelybottle.com^
+||homelyphonic.click^
 ||homeridsouredcoughs.cfd^
 ||homesicktheseheld.com^
 ||homespotaudience.com^
@@ -17341,6 +17405,7 @@ vkcdnservice.appspot.com^
 ||hvysnssofi.com^
 ||hvyzvahhnolsw.space^
 ||hw1umzhov6q7i8k2vgj1w73b.cfd^
+||hwbinokqwynap.website^
 ||hwbyspodhwjsf.online^
 ||hwdfqfdu.com^
 ||hwdlloibdukny.space^
@@ -17613,6 +17678,7 @@ vkcdnservice.appspot.com^
 ||idealmedia.io^
 ||idealvergent.cyou^
 ||ideecoral.com^
+||idelwxnqptpju.online^
 ||identicalprofile.com^
 ||identifycertainlybookie.com^
 ||idescargarapk.com^
@@ -17687,6 +17753,7 @@ vkcdnservice.appspot.com^
 ||ifecksstotter.com^
 ||iffkhsuxcxnjv.online^
 ||ifigent.com^
+||ifizmooeusawm.space^
 ||ifjwcirallqrx.website^
 ||iflqxkawkuanc.online^
 ||ifmazzwntwnwg.site^
@@ -17933,6 +18000,7 @@ vkcdnservice.appspot.com^
 ||imagingkneelankiness.com^
 ||imagingprelawpuzzle.com^
 ||imaretbirses.com^
+||imbathebazaars.com^
 ||imbrierbioticsmoneron.cyou^
 ||imbroinjodel.cfd^
 ||imbuemadeup.com^
@@ -18255,6 +18323,7 @@ vkcdnservice.appspot.com^
 ||insignificantexam.pro^
 ||insignificantpotential.com^
 ||insistent-worker.com^
+||insistentdevil.com^
 ||insistenthistory.pro^
 ||insitepromotion.com^
 ||insnative.com^
@@ -18645,6 +18714,7 @@ vkcdnservice.appspot.com^
 ||itskiddoan.club^
 ||itsmillionlead.com^
 ||itstuffnews.com^
+||ittnkzxsfggqx.website^
 ||ittoxicroakon.club^
 ||itubglwvthjwop6qtukfjfbnw.cfd^
 ||itvalleynews.com^
@@ -18848,12 +18918,14 @@ vkcdnservice.appspot.com^
 ||jabgbmoddpmjp.site^
 ||jacaminfley.com^
 ||jacamitympana.qpon^
+||jachtsingey.cfd^
 ||jackalbegging.com^
 ||jackalclenchedbedside.com^
 ||jackalhouseholdnostrils.com^
 ||jackaltimer.com^
 ||jackao.net^
 ||jackcivilization.com^
+||jackerskilned.cyou^
 ||jacketzerobelieved.com^
 ||jackieantapex.cfd^
 ||jackknifemonuments.com^
@@ -19086,6 +19158,7 @@ vkcdnservice.appspot.com^
 ||jeptzjijckiey.site^
 ||jeremytrumpiedukkha.qpon^
 ||jergbfaxt.com^
+||jerkedgaskins.cfd^
 ||jerkerlagen.qpon^
 ||jerkerzep.cyou^
 ||jeroljimunkkv.space^
@@ -19191,6 +19264,7 @@ vkcdnservice.appspot.com^
 ||jhhaekcwnbqhp.site^
 ||jhigujqqfkzhx.online^
 ||jhjgzxkdlztab.site^
+||jhjoprqevanwu.website^
 ||jhkfd.com^
 ||jhloeccwchpee.space^
 ||jhnvsxmcitxye.site^
@@ -19352,6 +19426,7 @@ vkcdnservice.appspot.com^
 ||jloymapbukmdc.space^
 ||jlpbymrzollix.space^
 ||jlpuzawkaasxh.site^
+||jlqwtuirzivvo.site^
 ||jlrgovibptuzp.online^
 ||jlujxipdixrw.com^
 ||jlvaxxjzpqavi.online^
@@ -19444,6 +19519,7 @@ vkcdnservice.appspot.com^
 ||jokfrivqogtwq.site^
 ||jokingaspirant.com^
 ||jokingflashlights.com^
+||joklzbyxvwxec.space^
 ||jolecyclist.com^
 ||jolhghbdjayis.website^
 ||jollityriotist.cyou^
@@ -19455,6 +19531,7 @@ vkcdnservice.appspot.com^
 ||jonahsanyasi.com^
 ||jonasfrozepyjamas.com^
 ||jonatovnvwcpy.space^
+||jonkcbomhjdvl.online^
 ||jonquewugg.qpon^
 ||jonrmgxcshyqx.space^
 ||jooiqfoclhybf.online^
@@ -19778,6 +19855,7 @@ vkcdnservice.appspot.com^
 ||jurysupposedshooter.com^
 ||jusgrmawfbaqu.com^
 ||juslikgondang.com^
+||justerscramel.com^
 ||justerswealds.qpon^
 ||justey.com^
 ||justifytartexterior.com^
@@ -19874,6 +19952,7 @@ vkcdnservice.appspot.com^
 ||jxvhcvhdeaadf.site^
 ||jxvwyr4l.xyz^
 ||jxwaghvsdx.com^
+||jxwdtnaxkogph.space^
 ||jxyoajgbdlkag.site^
 ||jxyseijobkzzn.space^
 ||jxyygqaqqkjqiu.com^
@@ -20138,6 +20217,7 @@ vkcdnservice.appspot.com^
 ||kdmizytjznodo.online^
 ||kdmupcsngkdoz.website^
 ||kdmyatytentionia.com^
+||kdqfwalenechm.space^
 ||kdrcjrqzizzev.website^
 ||kdrdctuzklnki.site^
 ||kdrwbvnzyvnwi.site^
@@ -20157,6 +20237,7 @@ vkcdnservice.appspot.com^
 ||kebabsscallom.cfd^
 ||kebbyizzyavicula.cyou^
 ||kebdnwepskuoe.website^
+||keckedgrucche.cfd^
 ||keckingslobdolor.qpon^
 ||kecklesaroynts.cyou^
 ||keckypools.qpon^
@@ -20925,6 +21006,7 @@ vkcdnservice.appspot.com^
 ||kunvertads.com^
 ||kuolkoola.com^
 ||kuppwuhxrlalt.site^
+||kuqdthumuclrn.site^
 ||kuqgnpzskjukc.site^
 ||kurdiapygiitedder.qpon^
 ||kurganpsycter.cyou^
@@ -21186,6 +21268,7 @@ vkcdnservice.appspot.com^
 ||lame-map.com^
 ||lameconnotation.com^
 ||lamentmungy.com^
+||lamettafiglikepepped.cyou^
 ||lamistapratal.cyou^
 ||lammasbananas.com^
 ||lammockdanite.com^
@@ -21367,6 +21450,7 @@ vkcdnservice.appspot.com^
 ||lcfegzfnnayrz.website^
 ||lcfurcblzoonf.online^
 ||lcfxfagwwpmef.online^
+||lcgcmmbgyxnaj.space^
 ||lcgwkdjniixjb.store^
 ||lchtraf.com^
 ||lcitatocqjyjg.website^
@@ -21493,6 +21577,7 @@ vkcdnservice.appspot.com^
 ||legitimatepowers.com^
 ||legowirjzjpra.online^
 ||legsuicidal.com^
+||lehitjxgbmmiz.website^
 ||lehmergambits.click^
 ||lehrmanhylomyssofties.cfd^
 ||lehvokexdzgro.online^
@@ -21573,6 +21658,7 @@ vkcdnservice.appspot.com^
 ||lexrqreuosm.com^
 ||leygborxkiehx.space^
 ||leyudceditkcm.website^
+||lezdpjtycfsep.space^
 ||lezqeklxpyhsk.space^
 ||lfavcwgydohba.store^
 ||lfbuzdkksweri.com^
@@ -21844,6 +21930,7 @@ vkcdnservice.appspot.com^
 ||litpzshqdkjvn.online^
 ||litrujsxxymfn.website^
 ||litseakokan.rest^
+||littenere.cyou^
 ||litterarenadisembroildisembroil.com^
 ||litterworerabbit.com^
 ||littlecutelions.com^
@@ -22201,6 +22288,7 @@ vkcdnservice.appspot.com^
 ||lovingflag.com^
 ||lovingmetal.com^
 ||lovingrelation.pro^
+||lovingwave.biz^
 ||lovrsdate.com^
 ||lowdahlitesvinland.cfd^
 ||lowdownchapletseracs.cyou^
@@ -22734,6 +22822,7 @@ vkcdnservice.appspot.com^
 ||mammothflow.pro^
 ||mammothsweetheart.com^
 ||mamshirt.com^
+||mamushibackup.com^
 ||mamydirect.com^
 ||manageejerid.cyou^
 ||managementgrandpa.com^
@@ -23300,6 +23389,7 @@ vkcdnservice.appspot.com^
 ||mhltmuriywswa.online^
 ||mhmrksbozygwo.online^
 ||mhnzcdghwawjvq.com^
+||mhplbexcfywbi.website^
 ||mhsmligjusofb.space^
 ||mhtgouywqxrxa.online^
 ||mhuavwvdvdkbg.website^
@@ -23318,6 +23408,7 @@ vkcdnservice.appspot.com^
 ||micatebumprewinds.cfd^
 ||micfagmbbtwda.website^
 ||michelkosalan.com^
+||michingdopster.cyou^
 ||microad.net^
 ||microadinc.com^
 ||microhmchakobu.cyou^
@@ -23506,6 +23597,7 @@ vkcdnservice.appspot.com^
 ||mjaksfykaaqrt.space^
 ||mjapvwzhaozgl.website^
 ||mjaytlowjzixs.site^
+||mjdopfsjozrlp.website^
 ||mjdvamevlrsxv.site^
 ||mjdvqfoffagkp.online^
 ||mjfazganzkdbw.space^
@@ -23831,6 +23923,7 @@ vkcdnservice.appspot.com^
 ||moosedrizzle.com^
 ||mooseflower.com^
 ||mooseviolet.com^
+||moostceils.rest^
 ||mootedacouchy.com^
 ||mootermedia.com^
 ||mootmancrouton.cyou^
@@ -23970,6 +24063,7 @@ vkcdnservice.appspot.com^
 ||mqellzroaxnfy.online^
 ||mqfutodipxrko.site^
 ||mqhcucabqhcwx.website^
+||mqhepjeayccpn.space^
 ||mqjqztibnyxor.space^
 ||mqjzikvmdjtrb.space^
 ||mqkosdxagptzh.online^
@@ -24211,6 +24305,7 @@ vkcdnservice.appspot.com^
 ||mvhnfemksjlss.site^
 ||mviasyrhzdmqr.site^
 ||mvisflenuppep.online^
+||mvkmjagcxqvwh.site^
 ||mvkxtrsnfdggx.site^
 ||mvmmigtkznbga.site^
 ||mvmrcygtoadgz.online^
@@ -24236,6 +24331,7 @@ vkcdnservice.appspot.com^
 ||mwbhwpawseqch.website^
 ||mwbiggxfiicoa.space^
 ||mwbowrybfgbcx.space^
+||mwbvdaisktucw.site^
 ||mwhjmncborxmg.website^
 ||mwiynfejuiwyv.space^
 ||mwjnirzamspps.space^
@@ -24574,6 +24670,7 @@ vkcdnservice.appspot.com^
 ||nbdysfxadsfji.website^
 ||nbevskgrmcsek.site^
 ||nbfhxoldzzydm.space^
+||nbhkgjqonsnqw.online^
 ||nbhohrknitzvk.online^
 ||nbhvaqybazipu.online^
 ||nbhwsdfzmjsr.com^
@@ -25031,6 +25128,7 @@ vkcdnservice.appspot.com^
 ||nkkxxhnfbqqsc.space^
 ||nkmsite.com^
 ||nknqotgyblbpr.space^
+||nkoclkofnurto.space^
 ||nkpauxyuzmgmk.online^
 ||nkponiwka.com^
 ||nkqvdnjlqfnvg.site^
@@ -25711,6 +25809,7 @@ vkcdnservice.appspot.com^
 ||nzpixlsm.com^
 ||nzppxnjtwffgy.space^
 ||nzqiunmenothx.online^
+||nzqvvjeiseypk.website^
 ||nzrfwzqdeqtci.site^
 ||nzuekqn.com^
 ||nzwecadkryhup.site^
@@ -25908,6 +26007,7 @@ vkcdnservice.appspot.com^
 ||octbgrwqwmnuu.site^
 ||octectlycopin.com^
 ||octetswales.qpon^
+||octnnlslpkqqn.website^
 ||octo25.me^
 ||octoatecopras.cyou^
 ||octonewjs.com^
@@ -26562,6 +26662,7 @@ vkcdnservice.appspot.com^
 ||operativebreeder.com^
 ||operatorhighsnake.com^
 ||opfourpro.org^
+||opgccxgvforoa.online^
 ||oph1y9nvizeucbw.cfd^
 ||ophcizitukjya.site^
 ||opheliadrysne.cyou^
@@ -26707,6 +26808,7 @@ vkcdnservice.appspot.com^
 ||ornafmlkuo.in^
 ||ornamentabsentlyluminous.com^
 ||orngxabtxwake.online^
+||ornnqerjtccyj.online^
 ||orozipuetosat.website^
 ||orpcmlekqqujdx.com^
 ||orphanrudimentary.com^
@@ -27220,6 +27322,7 @@ vkcdnservice.appspot.com^
 ||paeuyoidoanlo.site^
 ||pafmvycsjgbxc.space^
 ||page-kit.io^
+||pageantfrolicborgh.cfd^
 ||pagecrate.io^
 ||pagejunky.com^
 ||pagerpox.rest^
@@ -27291,6 +27394,7 @@ vkcdnservice.appspot.com^
 ||palpatecricketmajesty.com^
 ||palpateshakedecoy.com^
 ||palponcowpen.qpon^
+||paltdammara.cyou^
 ||palterupcatchsmarty.cfd^
 ||paltry-current.pro^
 ||paluinho.cloud^
@@ -28564,6 +28668,7 @@ vkcdnservice.appspot.com^
 ||popupgoldblocker.net^
 ||popupsblocker.org^
 ||popviking.com^
+||popvpyewyyvou.website^
 ||popxperts.com^
 ||popxyz.com^
 ||poqsrzievvwqy.site^
@@ -28591,10 +28696,12 @@ vkcdnservice.appspot.com^
 ||portnell.com^
 ||portptfeyfcnx.space^
 ||portslocked.com^
+||posdvmuuwpflt.online^
 ||poseursaedine.click^
 ||posewardenreligious.com^
 ||poshoburse.rest^
 ||positionduplicatehandwriting.com^
+||positivebrook.com^
 ||positivecello.com^
 ||positivefarm.me^
 ||positivelong.com^
@@ -29003,6 +29110,7 @@ vkcdnservice.appspot.com^
 ||proprietaryabbey.com^
 ||proprietordauntaddition.com^
 ||propu.sh^
+||propushaze.cfd^
 ||propylamoile.com^
 ||prosaicbully.cfd^
 ||proscholarshub.com^
@@ -29119,6 +29227,7 @@ vkcdnservice.appspot.com^
 ||psychiatricmagnet.com^
 ||psychidwhoops.cfd^
 ||psychonsharky.qpon^
+||psychsirkarcooking.cyou^
 ||pszggsvbtzzaa.space^
 ||pt-xb.xyz^
 ||pta.wcm.pl^
@@ -29476,6 +29585,7 @@ vkcdnservice.appspot.com^
 ||pyiukciljqkpc.space^
 ||pyjamasweated.com^
 ||pyjdzoawcvxel.site^
+||pykvolypmjlbi.space^
 ||pyldcrauzvgvw.site^
 ||pympjthnuzu.com^
 ||pynnywwoczyub.website^
@@ -29850,6 +29960,7 @@ vkcdnservice.appspot.com^
 ||qlkmasrw.com^
 ||qllbrima.com^
 ||qllvionltmkju.website^
+||qlmviuzjqluya.online^
 ||qlnniuyoptqpt.online^
 ||qlnwhkkvpnfpn.website^
 ||qloddgoeaqgre.space^
@@ -30128,6 +30239,7 @@ vkcdnservice.appspot.com^
 ||quarrelsomewhatsobbing.com^
 ||quarrybeforehandwillingly.com^
 ||quarterbackdisturbing.com^
+||quartzlotus.com^
 ||quasaransarie.cfd^
 ||quasherscops.com^
 ||quasicurrant.com^
@@ -30646,6 +30758,7 @@ vkcdnservice.appspot.com^
 ||rcyanwrt.in^
 ||rcygxjvmjadds.site^
 ||rcylnhskcjngh.online^
+||rdbntatvczums.website^
 ||rdcdzuzowsxnq.website^
 ||rdchdwkqmdhxr.website^
 ||rdduxznjoytvg.online^
@@ -30675,6 +30788,7 @@ vkcdnservice.appspot.com^
 ||rdtnrsjxybybd.site^
 ||rdtracer.com^
 ||rdtrck2.com^
+||rdvlhzwyebieq.website^
 ||rdvykytzscyex.site^
 ||rdwfbrzboplva.website^
 ||rdwmct.com^
@@ -31040,6 +31154,7 @@ vkcdnservice.appspot.com^
 ||representationenterprise.com^
 ||representationevaluationdescription.com^
 ||representationhairchain.com^
+||reprytiento.rest^
 ||reptilecategory.com^
 ||reptiledoodle.com^
 ||repugnsfuttah.cyou^
@@ -31538,6 +31653,8 @@ vkcdnservice.appspot.com^
 ||rmuancaxpzuj.com^
 ||rmukifaq.in^
 ||rmveddje.com^
+||rmxwwbrvvyxss.website^
+||rmxzerteuhgaw.online^
 ||rmyhibtadohj.com^
 ||rmzsglng.com^
 ||rmzyteljkkeds.website^
@@ -32099,6 +32216,7 @@ vkcdnservice.appspot.com^
 ||rwycumoq.in^
 ||rwzughyokkgua.site^
 ||rwzweheqfaqct.space^
+||rxalqfwnbitzb.space^
 ||rxanqdkkmskmw.com^
 ||rxawqfgzwnkiw.space^
 ||rxayc.com^
@@ -32473,6 +32591,7 @@ vkcdnservice.appspot.com^
 ||scaredpoundsresolve.com^
 ||scareshortnovel.com^
 ||scarevapidly.com^
+||scarfsbeccoapyrase.cfd^
 ||scarfstartpickle.com^
 ||scarlexa.com^
 ||scarreddeponer.com^
@@ -32793,6 +32912,7 @@ vkcdnservice.appspot.com^
 ||semqraso.net^
 ||sendalswaefu.com^
 ||sendeewhine.cfd^
+||senegalmidbodyrassled.cyou^
 ||senhorcoost.com^
 ||seniorointmentseminar.com^
 ||seniorstormfallen.com^
@@ -32946,6 +33066,7 @@ vkcdnservice.appspot.com^
 ||sftfanfxqjiso.website^
 ||sftyxvamhhblp.space^
 ||sfumhmojnljka.online^
+||sfumstxhanwui.online^
 ||sfwupoxzuurva.space^
 ||sfxsxbwmloubq.site^
 ||sfyafvkqzyfaj.online^
@@ -33352,6 +33473,7 @@ vkcdnservice.appspot.com^
 ||skatetimprojects.com^
 ||skatolecloven.com^
 ||skatolrooved.com^
+||skbczwjwwceeo.website^
 ||skbkubknjdecc.online^
 ||skcllgjwuhaeh.online^
 ||skdkvwchzjkfk.site^
@@ -33891,6 +34013,7 @@ vkcdnservice.appspot.com^
 ||sorrowdefinedasterisk.com^
 ||sorrowful-comment.pro^
 ||sorrowful-control.pro^
+||sosdhwtfgeeew.website^
 ||sospirochan.cyou^
 ||sottietanzine.qpon^
 ||sotzfabkmdzwt.space^
@@ -34030,6 +34153,7 @@ vkcdnservice.appspot.com^
 ||sphidaphyps.com^
 ||spicasamuchco.com^
 ||spice-sugar.net^
+||spiceacorn.com^
 ||spiceforthjobless.com^
 ||spicemuzzler.cfd^
 ||spiceoptimistic.com^
@@ -34440,6 +34564,7 @@ vkcdnservice.appspot.com^
 ||stoampaliy.net^
 ||stoatstecla.qpon^
 ||stockingsfiddlesophisticated.com^
+||stokercashel.com^
 ||stoledleeway.com^
 ||stoletellsgets.com^
 ||stomachmallow.com^
@@ -34454,6 +34579,7 @@ vkcdnservice.appspot.com^
 ||stoopeddiscourse.com^
 ||stooperesdras.cyou^
 ||stoopsellers.com^
+||stootribston.click^
 ||stopads-now.com^
 ||stoppagebertram.com^
 ||stoppedcrag.com^
@@ -35088,6 +35214,7 @@ vkcdnservice.appspot.com^
 ||tabaxirethnize.cyou^
 ||taberedscaups.qpon^
 ||tabershooplatrout.cfd^
+||tabhadtpegi.in^
 ||tabiraathecae.com^
 ||tabjnarbsbhlk.space^
 ||tabletfirmly.cyou^
@@ -35173,6 +35300,7 @@ vkcdnservice.appspot.com^
 ||tangingpashas.qpon^
 ||tangiritzy.com^
 ||tangleproceeding.com^
+||tangostornal.click^
 ||tanhablites.click^
 ||tankfangspain.com^
 ||tankroyaldivide.com^
@@ -35485,6 +35613,7 @@ vkcdnservice.appspot.com^
 ||testulesliwer.cyou^
 ||testyassociate.com^
 ||tesuquecymbid.com^
+||tesvinobinh.cfd^
 ||tesxmfmekkbln.space^
 ||tetanycapos.cfd^
 ||tetardloonery.cyou^
@@ -35494,6 +35623,7 @@ vkcdnservice.appspot.com^
 ||tetqudyeycomy.site^
 ||tettauckxtnzr.space^
 ||tettvlflcprdr.site^
+||tettyethylin.com^
 ||tetvxsedkmlgh.site^
 ||teucrisiwashhasten.cfd^
 ||teutonflanged.cfd^
@@ -35857,6 +35987,7 @@ vkcdnservice.appspot.com^
 ||tiuvjikpiivap.online^
 ||tiuyamhwqljgm.site^
 ||tivwrlyzroqve.site^
+||tiwlllcvrlffo.website^
 ||tiwoxxmrugfzh.online^
 ||tiwzocafnuafq.site^
 ||tiyt4brz9c1r1u.cfd^
@@ -36598,6 +36729,7 @@ vkcdnservice.appspot.com^
 ||tsoztmiqxzzun.website^
 ||tspops.com^
 ||tsrhscoypwewv.site^
+||tsrtuznccpllv.space^
 ||tsspositordatary.cfd^
 ||tstncdlspmvbc.space^
 ||tstwomzhxzkhf.site^
@@ -36726,6 +36858,7 @@ vkcdnservice.appspot.com^
 ||tupjatohvon.in^
 ||tuplemuscleswoks.cfd^
 ||tupshits.com^
+||tuqjkwjzyaftr.space^
 ||tuqwuqqxflqxa.online^
 ||tur-tur-key.com^
 ||turbaninfectedexterior.com^
@@ -36922,6 +37055,7 @@ vkcdnservice.appspot.com^
 ||tyol8xnp41pvrzp.cfd^
 ||tyotxwymbciuy.space^
 ||tyouqyiehilym.online^
+||tyoxkiwzqvfeh.website^
 ||typeouttrudge.com^
 ||typhicmegaerg.cfd^
 ||typhulaverging.cfd^
@@ -36965,6 +37099,7 @@ vkcdnservice.appspot.com^
 ||tzqdeqmlxhinp.site^
 ||tzr7llm7w7z5z95b.rest^
 ||tzremprgecyje.website^
+||tzrhslralubbx.online^
 ||tzrxajoveqvno.space^
 ||tzsmatvneyicj.space^
 ||tzsovmogeatxx.site^
@@ -37435,6 +37570,7 @@ vkcdnservice.appspot.com^
 ||unbushvarefrizzy.cfd^
 ||unbuxomeyrant.qpon^
 ||uncadyaewiajd.online^
+||uncamishipspries.cyou^
 ||uncanedraisons.com^
 ||uncannygallonerosion.com^
 ||uncannyidentifierfeed.com^
@@ -37539,6 +37675,7 @@ vkcdnservice.appspot.com^
 ||unhaspquartin.com^
 ||unhatedprotei.com^
 ||unhealthyirreparable.com^
+||unhentextanceupher.cyou^
 ||unhitchdusks.click^
 ||unhurtdittay.click^
 ||uniatherbane.cyou^
@@ -37731,6 +37868,7 @@ vkcdnservice.appspot.com^
 ||unynuatetmujq.space^
 ||uoarghkmwxcvj.website^
 ||uoayvkhgccupw.site^
+||uocvxgnxtnhxo.website^
 ||uofddaueodbeq.space^
 ||uohsqzovikvyr.online^
 ||uoizyoqicwwyo.space^
@@ -37789,6 +37927,7 @@ vkcdnservice.appspot.com^
 ||upholdbrilliancerecast.com^
 ||uphtenydsrbdt.space^
 ||uphufwudbxxhq.website^
+||upizdyfzmmjrg.space^
 ||upjakrsvmucdc.website^
 ||upjjlwirqifhe.space^
 ||upjvixrxinncr.space^
@@ -38058,6 +38197,7 @@ vkcdnservice.appspot.com^
 ||uufeoekcvzdwp.online^
 ||uufgarwmibysu.online^
 ||uufujrlqchjie.space^
+||uuguqtogvwnyb.online^
 ||uuhapochhbjzl.site^
 ||uuhhghulm.com^
 ||uuidksinc.net^
@@ -38088,6 +38228,7 @@ vkcdnservice.appspot.com^
 ||uv2rnirzt1u3yrptv9ngpb.cfd^
 ||uvbiyrhzsqcoq.space^
 ||uvceferhfwug.com^
+||uvdhfszptcmvq.space^
 ||uvdyihuopafgc.site^
 ||uveitisabaffingine.cyou^
 ||uvfckyovekkqh.space^
@@ -38502,6 +38643,7 @@ vkcdnservice.appspot.com^
 ||velvetdock.com^
 ||vendigamus.com^
 ||vendorfree.cyou^
+||vendorsfetuses.com^
 ||venduncloakident.cyou^
 ||veneeringhystericalreward.com^
 ||veneriskilldee.com^
@@ -38592,6 +38734,7 @@ vkcdnservice.appspot.com^
 ||vfjoawcligjcs.online^
 ||vfkwbnwrglemo.online^
 ||vfojvcbvfbekp.online^
+||vfokduumxjzwz.site^
 ||vfokhxiptwdpx.website^
 ||vfovdawtkslmt.site^
 ||vfpdbwwrvkecy.store^
@@ -39174,6 +39317,7 @@ vkcdnservice.appspot.com^
 ||vubhmskprvebn.online^
 ||vubhsoczpqfoa.space^
 ||vubmzx.com^
+||vubwogkktknsu.online^
 ||vucxfzsavoxdd.online^
 ||vudbctybnxdon.space^
 ||vudequyangktk.site^
@@ -39209,6 +39353,7 @@ vkcdnservice.appspot.com^
 ||vuzfmaofzw.in^
 ||vvaervdbcntvs.online^
 ||vvautxavycmwh.space^
+||vvbjwynrtcrtg.site^
 ||vvcszpzpuceps.space^
 ||vvdelmaxrtzas.online^
 ||vvdipsgqhrucp.online^
@@ -39234,6 +39379,7 @@ vkcdnservice.appspot.com^
 ||vvwoecwtugszl.online^
 ||vvwrajbckvfng.website^
 ||vvxzbmwfztkdl.online^
+||vwalfezmil.in^
 ||vwatrqyjlxtod.website^
 ||vwbjalrunlqrl.site^
 ||vwcmeebcmvgbq.website^
@@ -39359,6 +39505,7 @@ vkcdnservice.appspot.com^
 ||w55c.net^
 ||w6ecevvubhmntx.rest^
 ||w6f5f8r9.fun^
+||w7rqfu2r23yoxvtvmigyvcrque.cfd^
 ||w7u31ox8.xyz^
 ||w8j3w3vz7ymbtxmgfr13lqubz6yz8nr31k.cfd^
 ||w9kcl4q8umguc4.cfd^
@@ -39465,6 +39612,7 @@ vkcdnservice.appspot.com^
 ||wariednobis.com^
 ||warilyclickframes.com^
 ||warinesapful.cfd^
+||warlesswelder.com^
 ||warlikecouple.com^
 ||warlikeexcitement.pro^
 ||warliketruck.com^
@@ -39604,6 +39752,7 @@ vkcdnservice.appspot.com^
 ||wcgvbjuyhiljw.website^
 ||wchaeqxweyqph.space^
 ||wchkxmfshhpvc.online^
+||wcjqnakugigmf.site^
 ||wclpvybetahei.site^
 ||wcmcs.net^
 ||wcouljzipqyua.site^
@@ -39736,6 +39885,7 @@ vkcdnservice.appspot.com^
 ||weepy-fail.pro^
 ||weepylack.com^
 ||weevilypiquet.com^
+||weewdldzoysan.online^
 ||wegetpaid.net^
 ||wehboguwartjd.online^
 ||wehcqqqrrnxmd.space^
@@ -40155,6 +40305,7 @@ vkcdnservice.appspot.com^
 ||wjhanonquilpp.store^
 ||wjhbmpzfsrdxj.space^
 ||wjibjvgebkolf.space^
+||wjiecpxldjbea.space^
 ||wjieeshauugup.website^
 ||wjirnevntjlfn.space^
 ||wjkjigxhegfss.online^
@@ -40293,6 +40444,7 @@ vkcdnservice.appspot.com^
 ||wnvxsbctvedod.online^
 ||wnwtfmpsmslwi.site^
 ||wnwvv2xjlf8q41oigi51.cfd^
+||wnxhnlopdthfc.site^
 ||wnxluflnmqxyh.online^
 ||wo0f-woof.com^
 ||woaldskathode.com^
@@ -40396,6 +40548,7 @@ vkcdnservice.appspot.com^
 ||worried-advantage.com^
 ||worrisomegold.com^
 ||worrycuriositymafia.com^
+||worryephodszetas.cyou^
 ||worse-industry.pro^
 ||worstcommon.com^
 ||worstoffice.com^
@@ -40583,6 +40736,7 @@ vkcdnservice.appspot.com^
 ||wstlfwsmibwkw.site^
 ||wstnipfjthtmg.online^
 ||wsurseonbhtvr.space^
+||wsvoirxuiuked.space^
 ||wsxufppuayiui.online^
 ||wsyvfkontkxwr.space^
 ||wt2x6p7j.xyz^
@@ -40770,6 +40924,7 @@ vkcdnservice.appspot.com^
 ||wyojunmhapedc.site^
 ||wyprvtlugifle.site^
 ||wyrkxpdolvfeh.online^
+||wytingpuffingfattily.cyou^
 ||wyuaxwofqyyzd.space^
 ||wyujsbwlvzhqp.website^
 ||wyvcioftcidpi.space^
@@ -40894,6 +41049,7 @@ vkcdnservice.appspot.com^
 ||xc8yfo8ll29t9l134bh.cfd^
 ||xcazgiktebquy.website^
 ||xcbaaofcfwrhc.website^
+||xcbgcunvkxxvb.online^
 ||xccgwcsshrmrg.space^
 ||xccntpclgxpkn.space^
 ||xcdizpnjkxwsc.website^
@@ -40942,6 +41098,7 @@ vkcdnservice.appspot.com^
 ||xdopmddpydxpl.site^
 ||xdopqmkcwwyqv.site^
 ||xdpsqlmonufvf.site^
+||xdqukcwjeyrho.space^
 ||xdrelbgbndfnl.site^
 ||xdrthvtynhont.online^
 ||xdrzabqifqzrn.site^
@@ -40993,6 +41150,7 @@ vkcdnservice.appspot.com^
 ||xfdujdeybhizt.site^
 ||xfeepcaxswatm.website^
 ||xfehectueumst.online^
+||xffcwisgjgmfj.website^
 ||xfhucnvpxotti.site^
 ||xfifihbu.in^
 ||xflnjtnmywule.website^
@@ -41240,6 +41398,7 @@ vkcdnservice.appspot.com^
 ||xmlrtb.com^
 ||xmlwiz.com^
 ||xmlwolf.com^
+||xmmeneinnhdpx.space^
 ||xmmifrxpz.com^
 ||xmmvqizyxpdru.site^
 ||xmmxtkkndpbq.xyz^
@@ -41264,6 +41423,7 @@ vkcdnservice.appspot.com^
 ||xnfjictwvrnuz.site^
 ||xngbmsgvckcqi.space^
 ||xngfbikggrivf.site^
+||xngtwzbwxhgsp.space^
 ||xniyaklqxkech.website^
 ||xnjkjowmtijwa.online^
 ||xnjkxplrasnqu.space^
@@ -41673,6 +41833,7 @@ vkcdnservice.appspot.com^
 ||y6j7lxz72182jo.rest^
 ||y7bo6nwk.xyz^
 ||y7yxmr4j5wjertul2wt7hr9kpgly4o.cfd^
+||y82whh4gpch8yitbjfff5e7kyh.rest^
 ||y88znrorlk3z4v2fku.cfd^
 ||yababiverbpapingo.qpon^
 ||yabagaisiityc.site^
@@ -42153,7 +42314,9 @@ vkcdnservice.appspot.com^
 ||ymwgrmpsicymv.website^
 ||ymxcaxpqjnxvi.site^
 ||ymzukfvbwuofd.site^
+||ynafnxuhqfweo.online^
 ||ynafusihflnzm.online^
+||ynbywvhsozdak.site^
 ||yncraysbbttkk.space^
 ||yncsudpwwfklq.online^
 ||yncxarxkgdvoe.com^
@@ -42573,6 +42736,7 @@ vkcdnservice.appspot.com^
 ||z2c9n81uljvxgv4l.cfd^
 ||z5g022gc.xyz^
 ||z8hnppzl5no5ot8376zzwwgyzqu51r.cfd^
+||z8il58e72byji83wnkot49vv1hj8.cfd^
 ||z989qkwjq2r12qwyc76bbx7yp5k7cp.cfd^
 ||zaatpjzahehda.space^
 ||zabanit.xyz^
@@ -42773,6 +42937,7 @@ vkcdnservice.appspot.com^
 ||zevljjvsjvwvl.space^
 ||zewkj.com^
 ||zewuwkawo.com^
+||zexcymjsaiwmv.online^
 ||zextzccadpr.com^
 ||zexyivyvafozx.space^
 ||zeydoo.com^
@@ -43388,6 +43553,7 @@ vkcdnservice.appspot.com^
 ||zwfggkynmjymw.space^
 ||zwghopnylxsyk.online^
 ||zwgsousozhihm.space^
+||zwhtzytgsduhp.website^
 ||zwhuehapqxred.online^
 ||zwhwovyxxigtn.online^
 ||zwhxmiesycxku.com^
@@ -64502,8 +64668,8 @@ dlsdk.appsflyer.com^
 # A hosts file that aims to get rid of ads, tracking, scams & badware on (mostly) Swedish websites
 # ----
 # title:          Frellwit's Swedish Hosts File
-# last updated:   2026-11-26 07:13:09 CET
-# entries:        1156
+# last updated:   2026-11-30 06:56:20 CET
+# entries:        1158
 # format:         hosts (hosts -- in hosts file format)
 # homepage:       https://github.com/lassekongo83/Frellwits-filter-lists/
 ||a.optmnstr.com^
@@ -64922,9 +65088,11 @@ dlsdk.appsflyer.com^
 ||royapp.com^
 ||rpofsweden.com^
 ||rpofsweden.se^
+||rqs.eurocampings.se^
 ||rumcdn.geoedge.be^
 ||rum-http-intake.logs.datadoghq.eu^
 ||rum-reporter-prod.exp.bn.nr^
+||rytics.eurocampings.se^
 ||s.cartbooster.io^
 ||s.ntv.io^
 ||s10.histats.com^
@@ -71133,6 +71301,8 @@ dlsdk.appsflyer.com^
 ||r3qyp7j9t4.com^
 ||e9569c4ylc.com^
 ||injsbwqug6.com^
+||vptosc3zro.com^
+||hh0vv1yh7i.com^
 ||p8v8ww8rs.com^
 ||mmawgksv3.com^
 ||7kyqz7yew.com^
